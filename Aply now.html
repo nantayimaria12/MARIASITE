@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now | Bright Future Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<header>
+    <h1>Bright Future Secondary School</h1>
+    <p>Education for a bright future</p>
+    <nav>
+       
+        <a href="index.html">Home</a>
+        <a href="about us.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact us.html">Contact Us</a>
+        <a href="Aply now.html">Aply now</a>
+        
+    </nav>
+</header>
+
+<main>
+    <h2>Student Application Form</h2>
+    <p>Fill in the form below to apply for admission.</p>
+
+    <form  action="https://formspree.io/f/xjyrvqzn" method="post">
+       
+        <label for="student">Student Full Name:</label>
+        <input type="student" id="student" name="student name" required>
+
+        <label for="dob">Date of Birth:</label>
+         <input type="date" id="dob" placeholder="dd/mm/yy" name="date of birth">
+
+        <label for="class">Class Applying For:</label>
+        <select id="class" required>
+            <option value="">Select Class</option>
+            <option>Senior One</option>
+            <option>Senior Two</option>
+            <option>Senior Three</option>
+            <option>Senior Four</option>
+            <option>Senior Five</option>
+            <option>Senior Six</option>
+        </select>
+
+        <label for="parent">Parent/Guardian Name:</label>
+        <input type="parent" id="parent" name="parent name" required>
+
+        <label for="phone">Parent Phone Number:</label>
+        <input type="tel" id="phone" name="parent phone" required>
+
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email Address" required>
+
+        <button type="submit">Submit Application</button>
+    </form>
+
+    <p id="message"></p>
+</main>
+
+<footer>
+    <p>&copy;  Bright Future Secondary School.
+    All Rights Reserved.</p>
+     <p>Designed by Nantayi Maria Anusiatah  2026-BO71-21764 ,Junior web developer at marian studio</p>
+</footer>
+ <script src="javascript"></script>
+</body>
+</html>
